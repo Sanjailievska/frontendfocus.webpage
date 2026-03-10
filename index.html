@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Stackline — Ship Faster. Break Less.</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grid-bg"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">stack<span>line</span></div>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#waitlist">Waitlist</a></li>
+    <li><a href="#">Docs</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.getElementById('waitlist').scrollIntoView({behavior:'smooth'})">Get Early Access</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-inner">
+
+    <!-- LEFT: Copy -->
+    <div class="hero-left">
+      <div class="hero-tag">Now in private beta</div>
+      <h1>Ship faster.<br>Break <em>less.</em></h1>
+      <p class="hero-sub">Stackline is the CI/CD co-pilot that catches regressions before they catch you. Real-time pipeline observability, smart alerts, and auto-triage — all in one terminal-native dashboard.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="document.getElementById('waitlist').scrollIntoView({behavior:'smooth'})">Join the Waitlist</button>
+        <button class="btn-ghost" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">See how it works</button>
+      </div>
+    </div>
+
+    <!-- RIGHT: Dashboard mockup -->
+    <div class="hero-right">
+      <div class="dashboard">
+        <div class="db-topbar">
+          <span class="db-title">Pipeline Overview</span>
+          <span class="db-badge">● LIVE</span>
+        </div>
+        <div class="db-chart-area">
+          <div class="db-chart-label">Build success rate — last 14 days</div>
+          <svg class="db-sparkline" viewBox="0 0 340 60" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="sparkGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.25"/>
+                <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path class="spark-fill" d="M0,42 L24,38 L48,30 L72,32 L96,22 L120,26 L144,16 L168,20 L192,12 L216,16 L240,8 L264,11 L288,5 L312,8 L340,3 L340,60 L0,60 Z"/>
+            <path class="spark-line" d="M0,42 L24,38 L48,30 L72,32 L96,22 L120,26 L144,16 L168,20 L192,12 L216,16 L240,8 L264,11 L288,5 L312,8 L340,3"/>
+          </svg>
+          <div class="db-chart-value">98.4% <span class="db-up">↑ 2.1%</span></div>
+        </div>
+        <div class="db-section-label">Active Pipelines</div>
+        <div class="db-pipelines">
+          <div class="db-pipeline">
+            <div class="db-pipe-dot green"></div>
+            <div class="db-pipe-info">
+              <span class="db-pipe-name">main → production</span>
+              <span class="db-pipe-meta">build:prod · 2m 14s</span>
+            </div>
+            <span class="db-pipe-status pass">PASSED</span>
+          </div>
+          <div class="db-pipeline">
+            <div class="db-pipe-dot yellow"></div>
+            <div class="db-pipe-info">
+              <span class="db-pipe-name">feat/auth-refactor</span>
+              <span class="db-pipe-meta">test:unit · running…</span>
+            </div>
+            <span class="db-pipe-status running">RUNNING</span>
+          </div>
+          <div class="db-pipeline">
+            <div class="db-pipe-dot red"></div>
+            <div class="db-pipe-info">
+              <span class="db-pipe-name">fix/payment-edge</span>
+              <span class="db-pipe-meta">deploy:staging · 0m 48s</span>
+            </div>
+            <span class="db-pipe-status fail">FAILED</span>
+          </div>
+          <div class="db-pipeline">
+            <div class="db-pipe-dot green"></div>
+            <div class="db-pipe-info">
+              <span class="db-pipe-name">chore/deps-update</span>
+              <span class="db-pipe-meta">build:ci · 1m 05s</span>
+            </div>
+            <span class="db-pipe-status pass">PASSED</span>
+          </div>
+        </div>
+        <div class="db-metrics">
+          <div class="db-metric">
+            <div class="db-metric-val">1.8<span>s</span></div>
+            <div class="db-metric-label">Avg alert time</div>
+          </div>
+          <div class="db-metric">
+            <div class="db-metric-val">12<span>ms</span></div>
+            <div class="db-metric-label">P99 latency</div>
+          </div>
+          <div class="db-metric">
+            <div class="db-metric-val">0</div>
+            <div class="db-metric-label">Incidents today</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stat">
+    <div class="stat-num">4.2<span>×</span></div>
+    <div class="stat-label">Faster incident triage</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">99<span>%</span></div>
+    <div class="stat-label">Pipeline uptime, avg</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">800<span>+</span></div>
+    <div class="stat-label">Dev teams on waitlist</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">3<span>ms</span></div>
+    <div class="stat-label">Alert latency, p99</div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="section-label">Features</div>
+  <h2 class="section-title">Everything your pipeline<br>is missing.</h2>
+  <p class="section-sub">Built for engineering teams who are tired of drowning in noise and missing real signal.</p>
+
+  <div class="features-grid">
+    <div class="feature-card reveal" data-num="01">
+      <span class="feature-icon">⚡</span>
+      <div class="feature-title">Real-time Observability</div>
+      <p class="feature-desc">Watch every step of your CI/CD pipeline live. Drill into logs, traces, and metrics without leaving your terminal.</p>
+      <span class="feature-tag">Zero config</span>
+    </div>
+    <div class="feature-card reveal" data-num="02">
+      <span class="feature-icon">🧠</span>
+      <div class="feature-title">Smart Auto-triage</div>
+      <p class="feature-desc">Our model correlates failures with your diff, known flaky tests, and historical data — so you know what actually broke.</p>
+      <span class="feature-tag">AI-powered</span>
+    </div>
+    <div class="feature-card reveal" data-num="03">
+      <span class="feature-icon">🔔</span>
+      <div class="feature-title">Signal-filtered Alerts</div>
+      <p class="feature-desc">Get paged for things that matter. Stackline learns your pipeline's baseline and suppresses noise automatically.</p>
+      <span class="feature-tag">PagerDuty + Slack</span>
+    </div>
+    <div class="feature-card reveal" data-num="04">
+      <span class="feature-icon">🔗</span>
+      <div class="feature-title">Universal Integrations</div>
+      <p class="feature-desc">Plugs into GitHub Actions, CircleCI, Buildkite, GitLab, and Jenkins in under 60 seconds. One config file.</p>
+      <span class="feature-tag">60s setup</span>
+    </div>
+    <div class="feature-card reveal" data-num="05">
+      <span class="feature-icon">📊</span>
+      <div class="feature-title">DORA Metrics Dashboard</div>
+      <p class="feature-desc">Track deployment frequency, lead time, change fail rate, and MTTR — automatically computed across all your pipelines.</p>
+      <span class="feature-tag">Engineering health</span>
+    </div>
+    <div class="feature-card reveal" data-num="06">
+      <span class="feature-icon">🛡️</span>
+      <div class="feature-title">SOC 2 Ready</div>
+      <p class="feature-desc">Enterprise-grade security. SSO, audit logs, role-based access, and data residency options. Compliance built in, not bolted on.</p>
+      <span class="feature-tag">Enterprise</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials" style="border-top: 1px solid var(--border);">
+  <div class="section-label">Testimonials</div>
+  <h2 class="section-title">Loved by<br>engineering teams.</h2>
+  <p class="section-sub">Don't take our word for it — here's what early users are saying.</p>
+
+  <div class="testimonials-grid">
+
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"Stackline caught a deploy regression in 8 seconds flat. Our old setup would've taken 20 minutes of log-diving. Game changer."</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">JR</div>
+        <div>
+          <div class="testimonial-name">Jordan Reeves</div>
+          <div class="testimonial-role">Staff Engineer · Vercel</div>
+        </div>
+      </div>
+      <div class="testimonial-stars">★★★★★</div>
+    </div>
+
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"We integrated in under a minute. The auto-triage is scary good — it correctly blamed a flaky test and not our PR every single time."</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">SM</div>
+        <div>
+          <div class="testimonial-name">Sofia Marchetti</div>
+          <div class="testimonial-role">DevOps Lead · Linear</div>
+        </div>
+      </div>
+      <div class="testimonial-stars">★★★★★</div>
+    </div>
+
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"Finally a tool that understands CI/CD noise. Our on-call rotation went from dreading Mondays to actually trusting our alerts again."</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">AK</div>
+        <div>
+          <div class="testimonial-name">Arjun Kapoor</div>
+          <div class="testimonial-role">VP Engineering · Loom</div>
+        </div>
+      </div>
+      <div class="testimonial-stars">★★★★★</div>
+    </div>
+
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"The DORA metrics dashboard alone justified the Pro plan. We cut our mean time to recovery by 60% in the first month."</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">TC</div>
+        <div>
+          <div class="testimonial-name">Tara Chen</div>
+          <div class="testimonial-role">Platform Eng · Notion</div>
+        </div>
+      </div>
+      <div class="testimonial-stars">★★★★★</div>
+    </div>
+
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"Switched from a Datadog + PagerDuty combo. Stackline is half the price and 10x less configuration. Our team was set up before lunch."</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">PW</div>
+        <div>
+          <div class="testimonial-name">Pete Walsh</div>
+          <div class="testimonial-role">Senior SRE · Stripe</div>
+        </div>
+      </div>
+      <div class="testimonial-stars">★★★★★</div>
+    </div>
+
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"I demoed this to our CTO on a Friday afternoon. By Monday we had org-wide rollout approved. That's how good the pitch sells itself."</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">NB</div>
+        <div>
+          <div class="testimonial-name">Nina Bosch</div>
+          <div class="testimonial-role">Engineering Manager · Figma</div>
+        </div>
+      </div>
+      <div class="testimonial-stars">★★★★★</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing" style="background: var(--surface); border-top: 1px solid var(--border);">
+  <div class="section-label">Pricing</div>
+  <h2 class="section-title">Transparent.<br>No surprises.</h2>
+  <p class="section-sub">Start free, scale as you grow. Cancel anytime.</p>
+
+  <div class="pricing-grid">
+    <div class="price-card reveal">
+      <div class="price-plan">Starter</div>
+      <div class="price-amount"><sup>$</sup>0</div>
+      <div class="price-period">Free forever</div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li>Up to 3 pipelines</li>
+        <li>500 builds / month</li>
+        <li>7-day log retention</li>
+        <li>Slack alerts</li>
+        <li class="dim">Auto-triage</li>
+        <li class="dim">DORA metrics</li>
+      </ul>
+      <button class="btn-plan" onclick="openModal('Starter', 'Free forever', ['Up to 3 pipelines', '500 builds / month', '7-day log retention', 'Slack alerts'])">Get started free</button>
+    </div>
+
+    <div class="price-card featured reveal">
+      <div class="price-plan">Pro</div>
+      <div class="price-amount"><sup>$</sup>49</div>
+      <div class="price-period">per seat / month</div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li>Unlimited pipelines</li>
+        <li>Unlimited builds</li>
+        <li>90-day log retention</li>
+        <li>Slack + PagerDuty + webhooks</li>
+        <li>AI auto-triage</li>
+        <li>DORA metrics dashboard</li>
+      </ul>
+      <button class="btn-plan" onclick="openModal('Pro', '$49 / seat / month', ['Unlimited pipelines', 'Unlimited builds', '90-day log retention', 'Slack + PagerDuty + webhooks', 'AI auto-triage', 'DORA metrics dashboard'])">Start 14-day trial</button>
+    </div>
+
+    <div class="price-card reveal">
+      <div class="price-plan">Enterprise</div>
+      <div class="price-amount" style="font-size:36px; letter-spacing:-1px; padding-top:6px;">Custom</div>
+      <div class="price-period">Volume pricing</div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li>Everything in Pro</li>
+        <li>SSO / SAML</li>
+        <li>Dedicated Slack channel</li>
+        <li>Custom data residency</li>
+        <li>SLA guarantee</li>
+        <li>SOC 2 report on request</li>
+      </ul>
+      <button class="btn-plan" onclick="openModal('Enterprise', 'Custom pricing', ['Everything in Pro', 'SSO / SAML', 'Dedicated Slack channel', 'Custom data residency', 'SLA guarantee', 'SOC 2 report on request'])">Talk to sales</button>
+    </div>
+  </div>
+</section>
+
+<!-- WAITLIST CTA -->
+<section class="cta-section" id="waitlist">
+  <div class="cta-inner">
+    <div class="section-label">Early Access</div>
+    <h2 class="section-title">Be first in<br>the pipeline.</h2>
+    <p class="section-sub" style="margin-bottom: 0;">Join 800+ engineering teams waiting for access. Early members get 3 months of Pro free.</p>
+
+    <div class="waitlist-form">
+      <input class="waitlist-input" type="email" id="email-input" placeholder="you@yourcompany.com" />
+      <button class="waitlist-btn" onclick="handleSignup()">Reserve my spot →</button>
+    </div>
+    <div class="waitlist-note">No spam. Unsubscribe anytime. Your email is safe with us.</div>
+    <div class="success-msg" id="success-msg">✓ You're on the list! We'll be in touch soon.</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo" style="font-size:16px;">stack<span style="color:var(--accent)">line</span></div>
+  <div style="display:flex; gap:32px;">
+    <a href="#" style="color:var(--text-dim); text-decoration:none;">Privacy</a>
+    <a href="#" style="color:var(--text-dim); text-decoration:none;">Terms</a>
+    <a href="#" style="color:var(--text-dim); text-decoration:none;">Docs</a>
+    <a href="#" style="color:var(--text-dim); text-decoration:none;">GitHub</a>
+  </div>
+  <div>© 2026 Stackline, Inc.</div>
+</footer>
+
+<script src="script.js"></script>
+
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+  <div class="modal" id="modal">
+    <button class="modal-close" onclick="closeModal(null)">✕</button>
+    <div class="modal-plan-badge" id="modal-badge">Starter</div>
+    <h3 class="modal-title">Get started with <span id="modal-plan-name">Starter</span></h3>
+    <p class="modal-sub" id="modal-sub">Free forever</p>
+    <div class="modal-divider"></div>
+    <ul class="modal-features" id="modal-features"></ul>
+    <div class="modal-divider"></div>
+    <div class="modal-fields">
+      <div class="modal-field">
+        <label>Full name</label>
+        <input type="text" id="modal-name" placeholder="Jane Smith" />
+      </div>
+      <div class="modal-field">
+        <label>Work email</label>
+        <input type="email" id="modal-email" placeholder="jane@company.com" />
+      </div>
+      <div class="modal-field">
+        <label>Company name</label>
+        <input type="text" id="modal-company" placeholder="Acme Inc." />
+      </div>
+      <div class="modal-field">
+        <label>Team size</label>
+        <select id="modal-team">
+          <option value="">Select size…</option>
+          <option>Just me</option>
+          <option>2–10</option>
+          <option>11–50</option>
+          <option>51–200</option>
+          <option>200+</option>
+        </select>
+      </div>
+    </div>
+    <button class="modal-submit" id="modal-submit" onclick="submitModal()">Reserve my spot →</button>
+    <div class="modal-success" id="modal-success">✓ You're in! We'll be in touch shortly.</div>
+    <p class="modal-note">No credit card required. Cancel anytime.</p>
+  </div>
+</div>
+
+</body>
+</html>
